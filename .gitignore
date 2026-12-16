@@ -1,0 +1,14 @@
+# API Keys
+.env
+.env.*
+!.env.example
+
+# Virtual Environments
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Testing Cache
+.pytest_cache/
